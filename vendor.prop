@@ -4,3 +4,8 @@ ro.hardware.audio.primary=amazon_wrapper
 
 # Crypto
 ro.crypto.dm_default_key.options_format.version=2
+
+# Volume steps
+ro.config.alarm_vol_steps=25
+ro.config.media_vol_steps=25
+ro.config.vc_call_vol_steps=25
