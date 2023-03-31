@@ -13,6 +13,9 @@ BOARD_BOOT_HEADER_VERSION := 1
 
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 
+# Display
+TARGET_SCREEN_DENSITY := 213
+
 # Kernel
 TARGET_KERNEL_CONFIG := mt8168_defconfig onyx.config
 
