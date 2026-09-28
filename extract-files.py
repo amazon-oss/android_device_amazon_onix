@@ -42,6 +42,8 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/lib/libmtkcam.featurepipe.streaming.so', 'vendor/lib/libmtkcam.featurepipe.vsdof_util.so',
      'vendor/lib/libmtkcam_3rdparty.mtk.so', 'vendor/lib/libmtkcam_3rdparty.so', 'vendor/lib/libmtkcam_hwnode.so'): blob_fixup()
         .replace_needed('libdpframework.so', 'libdpframework_compat.so'),
+    'vendor/lib/libcam.utils.sensorprovider.so': blob_fixup()
+        .replace_needed('libsensorndkbridge.so', 'android.hardware.sensors@1.0-convert-shared.so'),
     ('vendor/lib/libcam3a_imem.so', 'vendor/lib/libcamdrv.so', 'vendor/lib/libmtkcam_imgbuf.so'): blob_fixup()
         .add_needed('libion_mtk_compat.so')
         .binary_regex_replace(b'\x00ion_custom_ioctl\x00', b'\x00ion_compat_ioctl\x00'),
