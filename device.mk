@@ -10,6 +10,9 @@ $(call inherit-product, device/amazon/mt8168-common/mt8168.mk)
 PRODUCT_AAPT_CONFIG := normal
 PRODUCT_AAPT_PREF_CONFIG := tvdpi
 
+# Dalvik
+$(call inherit-product, frameworks/native/build/tablet-7in-xhdpi-2048-dalvik-heap.mk)
+
 # Rootdir
 PRODUCT_PACKAGES += \
     fstab.mt8168 \
