@@ -63,7 +63,8 @@ PRODUCT_PACKAGES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
-    FrameworksResOverlayOnix
+    FrameworksResOverlayOnix \
+    WifiResOverlayOnix
 
 # Power
 PRODUCT_COPY_FILES += \
