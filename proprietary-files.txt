@@ -141,6 +141,7 @@ vendor/firmware/SMicBin_rt5518_mode21.dat
 vendor/firmware/SMicBin_rt5518_mode22.dat
 vendor/firmware/SMicBin_rt5518_mode23.dat
 vendor/firmware/SMicBin_rt5518_mode24.dat
+system/lib/vndk-28/android.hardware.audio.common@4.0-util.so:vendor/lib/android.hardware.audio.common@4.0-util-v28.so;FIX_SONAME
 vendor/lib/hw/audio.primary.mt8168.so:vendor/lib/hw/audio.primary_amazon.mt8168.so;FIX_SONAME
 vendor/lib/libasp.so
 vendor/lib/libaudio_param_parser-vnd.so
@@ -154,10 +155,12 @@ vendor/lib/libbessound_hd_mtk_vendor.so
 vendor/lib/libblisrc32_vendor.so
 vendor/lib/libbluetooth_mtk_pure.so
 vendor/lib/libcvsd_mtk.so
+system/lib/vndk-28/libmedia_helper.so:vendor/lib/libmedia_helper-v28.so;FIX_SONAME
 vendor/lib/libmsbc_mtk.so
 vendor/lib/libmtklimiter_vendor.so
 vendor/lib/libmtkshifter_vendor.so
 vendor/lib/libspeech_enh_lib.so
+system/lib/vndk-28/libxml2.so:vendor/lib/libxml2-v28.so;FIX_SONAME
 vendor/lib/vendor.mediatek.hardware.power@2.0.so
 
 # Bluetooth - from quartz-user 11 RS8338.3339N 0030132734720 amz-p,release-keys

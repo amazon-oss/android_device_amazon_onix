@@ -29,6 +29,11 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib/lib_uree_mtk_modular_drm.so': blob_fixup()
         .add_needed('libion_mtk_compat.so')
         .binary_regex_replace(b'\x00ion_custom_ioctl\x00', b'\x00ion_compat_ioctl\x00'),
+    'vendor/lib/libaudio_param_parser-vnd.so': blob_fixup()
+        .replace_needed('libxml2.so', 'libxml2-v28.so'),
+    'vendor/lib/libaudioprimarydevicehalifclient.so': blob_fixup()
+        .replace_needed('android.hardware.audio.common@4.0-util.so', 'android.hardware.audio.common@4.0-util-v28.so')
+        .replace_needed('libmedia_helper.so', 'libmedia_helper-v28.so'),
     ('vendor/lib/libnvram.so', 'vendor/lib64/libnvram.so'): blob_fixup()
         .add_needed('libbase_shim.so'),
 }  # fmt: skip
