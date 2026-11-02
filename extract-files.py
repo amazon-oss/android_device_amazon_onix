@@ -37,6 +37,14 @@ blob_fixups: blob_fixups_user_type = {
     ('vendor/lib/libbessound_hd_mtk_vendor.so', 'vendor/lib/libcvsd_mtk.so', 'vendor/lib/libmsbc_mtk.so',
      'vendor/lib/libmtklimiter_vendor.so', 'vendor/lib/libmtkshifter_vendor.so'): blob_fixup()
         .add_needed('liblog.so'),
+    ('vendor/lib/libcam.feature_utils.so', 'vendor/lib/libcam.iopipe.so', 'vendor/lib/libfeature.face.so',
+     'vendor/lib/libimageio_plat_drv.so', 'vendor/lib/libmtkcam.featurepipe.capture.so',
+     'vendor/lib/libmtkcam.featurepipe.streaming.so', 'vendor/lib/libmtkcam.featurepipe.vsdof_util.so',
+     'vendor/lib/libmtkcam_3rdparty.mtk.so', 'vendor/lib/libmtkcam_3rdparty.so', 'vendor/lib/libmtkcam_hwnode.so'): blob_fixup()
+        .replace_needed('libdpframework.so', 'libdpframework_compat.so'),
+    ('vendor/lib/libcam3a_imem.so', 'vendor/lib/libcamdrv.so', 'vendor/lib/libmtkcam_imgbuf.so'): blob_fixup()
+        .add_needed('libion_mtk_compat.so')
+        .binary_regex_replace(b'\x00ion_custom_ioctl\x00', b'\x00ion_compat_ioctl\x00'),
     ('vendor/lib/libnvram.so', 'vendor/lib64/libnvram.so'): blob_fixup()
         .add_needed('libbase_shim.so'),
 }  # fmt: skip
