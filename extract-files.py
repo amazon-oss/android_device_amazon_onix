@@ -45,6 +45,8 @@ blob_fixups: blob_fixups_user_type = {
     ('vendor/lib/libcam3a_imem.so', 'vendor/lib/libcamdrv.so', 'vendor/lib/libmtkcam_imgbuf.so'): blob_fixup()
         .add_needed('libion_mtk_compat.so')
         .binary_regex_replace(b'\x00ion_custom_ioctl\x00', b'\x00ion_compat_ioctl\x00'),
+    'vendor/lib/libmtkcam_stdutils.so': blob_fixup()
+        .add_needed('libutils_shim.so'),
     ('vendor/lib/libnvram.so', 'vendor/lib64/libnvram.so'): blob_fixup()
         .add_needed('libbase_shim.so'),
 }  # fmt: skip
