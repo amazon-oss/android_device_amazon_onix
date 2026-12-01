@@ -6,6 +6,12 @@ ro.hardware.audio.primary=amazon_wrapper_v28
 vendor.camera.mdp.cz.enable=0
 vendor.camera.mdp.dre.enable=0
 
+# LMK
+ro.lmk.psi_complete_stall_ms=150
+ro.lmk.swap_free_low_percentage=20
+ro.lmk.thrashing_limit=30
+ro.lmk.thrashing_limit_decay=50
+
 # Media
 vendor.mtk.vdec.waitkeyframeforplay=1
 
