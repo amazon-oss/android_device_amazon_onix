@@ -9,3 +9,10 @@ prebuilt_etc {
     vendor: true,
     ramdisk_available: true,
 }
+
+prebuilt_etc {
+    name: "init.onix.rc",
+    src: "etc/init.onix.rc",
+    sub_dir: "init",
+    vendor: true,
+}

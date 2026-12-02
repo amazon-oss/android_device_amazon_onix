@@ -21,7 +21,8 @@ PRODUCT_PACKAGES += \
 # Rootdir
 PRODUCT_PACKAGES += \
     fstab.mt8168 \
-    fstab.mt8168.ramdisk
+    fstab.mt8168.ramdisk \
+    init.onix.rc
 
 # Screen
 TARGET_SCREEN_HEIGHT := 1280

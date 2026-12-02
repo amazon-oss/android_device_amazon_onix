@@ -1,0 +1,5 @@
+on post-fs-data
+    # Fuel gauge
+    chown system system /mnt/vendor/nvcfg/fg
+    chown system system /mnt/vendor/nvcfg/fg/car_tune_value
+    chown system system /mnt/vendor/nvcfg/fg/old_fg_data

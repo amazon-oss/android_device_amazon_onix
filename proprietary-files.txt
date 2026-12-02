@@ -4,6 +4,13 @@
 vendor/lib/lib_uree_mtk_modular_drm.so
 vendor/lib/liboemcrypto.so
 
+# Fuel gauge - from quartz-user 11 RS8338.3339N 0030132734720 amz-p,release-keys
+vendor/bin/fuelgauged|b901dc550efab51344c2b0a2fd579e3d7cd1427d
+vendor/bin/fuelgauged_nvram|1f3f1551a8a69cc8b2746ac950e2855bf80e8560
+vendor/etc/init/fuelgauged_init.rc|059d27cf33a84a559d45597be9f1f700dbb0d947
+vendor/etc/init/fuelgauged_nvram_init.rc|dc3ce4fc473a1136b311e4bc8d793959a426a7bb
+vendor/lib/libfgauge_gm30.so|bd4eef951da18804e9884486bca4eb4fa27414f2
+
 # Keymaster
 vendor/lib/hw/keystore.mt8168.so
 system/lib/vndk-28/libkeymaster_messages.so:vendor/lib/libkeymaster_messages-v28.so;FIX_SONAME
