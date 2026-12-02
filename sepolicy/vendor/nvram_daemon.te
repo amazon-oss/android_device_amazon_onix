@@ -1,0 +1,2 @@
+dontaudit nvram_daemon default_prop:file r_file_perms;
+dontaudit nvram_daemon default_prop:property_service set;
