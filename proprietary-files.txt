@@ -1,5 +1,9 @@
 # Unpinned blobs from Amazon/onyx/onyx:9/PS7331.4463N/0031575863040:user/amz-p,release-keys
 
+# Bluetooth - from quartz-user 11 RS8338.3339N 0030132734720 amz-p,release-keys
+vendor/lib64/libbluetooth_mtk.so|6b0981058919ef1df8c511c031bb67c9b9426ebb
+vendor/lib64/libbt-vendor.so|34db9333c3db2d3e50432a46f89257a4d79a192a
+
 # DRM
 vendor/lib/lib_uree_mtk_modular_drm.so
 vendor/lib/liboemcrypto.so
