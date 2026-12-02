@@ -36,6 +36,10 @@ namespace_imports = [
 blob_fixups: blob_fixups_user_type = {
     'vendor/bin/rpmb_svc': blob_fixup()
         .binary_regex_replace(b'/dev/block/mmcblk0rpmb', b'/dev/mmcblk0rpmb\x00\x00\x00\x00\x00\x00'),
+    ('vendor/lib/hw/audio.primary_amazon.mt8168.so', 'vendor/lib/vendor.mediatek.hardware.camera.ccap@1.0.so',
+     'vendor/lib/vendor.mediatek.hardware.camera.lomoeffect@1.0.so', 'vendor/lib/vendor.mediatek.hardware.power@1.1.so',
+     'vendor/lib/vendor.mediatek.hardware.power@2.0.so'): blob_fixup()
+        .add_needed('libhidlbase_shim.so'),
     'vendor/lib/hw/keystore.mt8168.so': blob_fixup()
         .replace_needed('libkeymaster_messages.so', 'libkeymaster_messages-v28.so'),
     'vendor/lib/libMtkOmxVdecEx.so': blob_fixup()
