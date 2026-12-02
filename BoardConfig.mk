@@ -8,6 +8,11 @@ DEVICE_PATH := device/amazon/onix
 # Inherit from the common tree
 include device/amazon/mt8168-common/BoardConfigCommon.mk
 
+# Boot Image
+BOARD_BOOT_HEADER_VERSION := 1
+
+BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
+
 # Kernel
 TARGET_KERNEL_CONFIG := mt8168_defconfig onyx.config
 
