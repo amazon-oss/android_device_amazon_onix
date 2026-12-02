@@ -2,6 +2,11 @@
 ro.audio.monitorRotation=true
 ro.hardware.audio.primary=amazon_wrapper
 
+# Camera
+vendor.camera.mdp.cz.enable=0
+vendor.camera.mdp.dre.enable=0
+vendor.debug.camera.capture.boost.disable=1
+
 # Crypto
 ro.crypto.dm_default_key.options_format.version=2
 
