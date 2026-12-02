@@ -10,6 +10,11 @@ $(call inherit-product, device/amazon/mt8168-common/mt8168.mk)
 PRODUCT_AAPT_CONFIG := normal
 PRODUCT_AAPT_PREF_CONFIG := tvdpi
 
+# Rootdir
+PRODUCT_PACKAGES += \
+    fstab.mt8168 \
+    fstab.mt8168.ramdisk
+
 # Screen
 TARGET_SCREEN_HEIGHT := 1280
 TARGET_SCREEN_WIDTH := 800
