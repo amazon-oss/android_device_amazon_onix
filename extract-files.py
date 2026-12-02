@@ -5,6 +5,7 @@
 #
 
 from extract_utils.fixups_blob import (
+    blob_fixup,
     blob_fixups_user_type,
 )
 from extract_utils.main import (
@@ -19,6 +20,8 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
+    'vendor/bin/rpmb_svc': blob_fixup()
+        .binary_regex_replace(b'/dev/block/mmcblk0rpmb', b'/dev/mmcblk0rpmb\x00\x00\x00\x00\x00\x00'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
