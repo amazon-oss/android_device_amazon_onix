@@ -1,4 +1,8 @@
 on post-fs-data
+    # Audio
+    mkdir /data/vendor/amzn_audio 0770 audioserver audio
+    mkdir /data/vendor/audiohal 0771 audioserver audio
+
     # Fuel gauge
     chown system system /mnt/vendor/nvcfg/fg
     chown system system /mnt/vendor/nvcfg/fg/car_tune_value
