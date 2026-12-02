@@ -13,6 +13,11 @@ PRODUCT_AAPT_PREF_CONFIG := tvdpi
 # Dalvik
 $(call inherit-product, frameworks/native/build/tablet-7in-xhdpi-2048-dalvik-heap.mk)
 
+# Keymaster
+PRODUCT_PACKAGES += \
+    android.hardware.keymaster@3.0-impl:32 \
+    android.hardware.keymaster@3.0-service.onix
+
 # Rootdir
 PRODUCT_PACKAGES += \
     fstab.mt8168 \
