@@ -1,0 +1,16 @@
+# Extcon
+genfscon sysfs /devices/platform/odm/odm:extcon_usb_typec/extcon                                                u:object_r:sysfs_extcon:s0
+
+# Input
+genfscon sysfs /devices/platform/soc/11008000.i2c/i2c-1/1-0038/gesture_wakeup                                   u:object_r:sysfs_tap_to_wake:s0
+genfscon sysfs /devices/platform/soc/11008000.i2c/i2c-1/1-005d/gesture_wakeup                                   u:object_r:sysfs_tap_to_wake:s0
+
+# Leds
+genfscon sysfs /devices/platform/soc/11007000.i2c/i2c-0/0-0034/mt6370_pmu_bled/leds                             u:object_r:sysfs_leds:s0
+
+# Wakeup
+genfscon sysfs /devices/platform/odm/odm:hall_sensors/wakeup                                                    u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/odm/odm:rt-pd-manager/wakeup                                                   u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/11007000.i2c/i2c-0/0-0034/wakeup                                           u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/11007000.i2c/i2c-0/0-004e/tcpc/type_c_port0/dual-role-type_c_port0/wakeup  u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/11007000.i2c/i2c-0/0-004e/wakeup                                           u:object_r:sysfs_wakeup:s0
