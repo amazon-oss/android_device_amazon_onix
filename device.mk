@@ -61,6 +61,10 @@ PRODUCT_PACKAGES += \
     android.hardware.keymaster@3.0-impl:32 \
     android.hardware.keymaster@3.0-service.onix
 
+# Power
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
+
 # Rootdir
 PRODUCT_PACKAGES += \
     fstab.mt8168 \
