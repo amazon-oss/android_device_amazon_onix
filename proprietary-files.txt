@@ -1,5 +1,8 @@
 # Unpinned blobs from Amazon/onyx/onyx:9/PS7331.4463N/0031575863040:user/amz-p,release-keys
 
+# Keymaster
+vendor/lib/hw/keystore.mt8168.so
+
 # TEE
 vendor/bin/rpmb_svc
 vendor/etc/init/rpmb_svc.rc
