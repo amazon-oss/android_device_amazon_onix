@@ -8,6 +8,20 @@ vendor/lib/liboemcrypto.so
 vendor/lib/hw/keystore.mt8168.so
 system/lib/vndk-28/libkeymaster_messages.so:vendor/lib/libkeymaster_messages-v28.so;FIX_SONAME
 
+# NVRAM
+vendor/bin/nvram_daemon
+vendor/etc/init/nvram_daemon.rc
+vendor/lib/libcustom_nvram.so
+vendor/lib/libfile_op.so
+vendor/lib/libnvram.so
+vendor/lib/libnvram_daemon_callback.so
+vendor/lib/libnvram_platform.so
+
+# NVRAM - from quartz-user 11 RS8338.3339N 0030132734720 amz-p,release-keys
+vendor/lib64/libcustom_nvram.so|2431f3ae4eb1e1a2b208d2ddd2e58e3de06578e1
+vendor/lib64/libnvram.so|9bdc7abdd1c32631ce939d310e6c651b5e2e3579
+vendor/lib64/libnvram_platform.so|5c9df68c1db2ccd208f8cb28e4473691400fe334
+
 # TEE
 vendor/bin/rpmb_svc
 vendor/etc/init/rpmb_svc.rc
