@@ -1,5 +1,9 @@
 # Unpinned blobs from Amazon/onyx/onyx:9/PS7331.4463N/0031575863040:user/amz-p,release-keys
 
+# DRM
+vendor/lib/lib_uree_mtk_modular_drm.so
+vendor/lib/liboemcrypto.so
+
 # Keymaster
 vendor/lib/hw/keystore.mt8168.so
 system/lib/vndk-28/libkeymaster_messages.so:vendor/lib/libkeymaster_messages-v28.so;FIX_SONAME

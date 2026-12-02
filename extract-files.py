@@ -24,6 +24,9 @@ blob_fixups: blob_fixups_user_type = {
         .binary_regex_replace(b'/dev/block/mmcblk0rpmb', b'/dev/mmcblk0rpmb\x00\x00\x00\x00\x00\x00'),
     'vendor/lib/hw/keystore.mt8168.so': blob_fixup()
         .replace_needed('libkeymaster_messages.so', 'libkeymaster_messages-v28.so'),
+    'vendor/lib/lib_uree_mtk_modular_drm.so': blob_fixup()
+        .add_needed('libion_mtk_compat.so')
+        .binary_regex_replace(b'\x00ion_custom_ioctl\x00', b'\x00ion_compat_ioctl\x00'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
