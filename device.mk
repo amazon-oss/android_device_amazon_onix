@@ -65,6 +65,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     FrameworksResOverlayOnix \
     SettingsProviderOverlayOnix \
+    SystemUIOverlayOnix \
     WifiResOverlayOnix
 
 # Power
