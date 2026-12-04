@@ -9,9 +9,18 @@ function blob_fixup() {
         vendor/bin/rpmb_svc)
             sed -i "s|/dev/block/mmcblk0rpmb|/dev/mmcblk0rpmb\x00\x00\x00\x00\x00\x00|" "${2}"
             ;;
+        vendor/lib/hw/audio.primary_amazon.mt8168.so)
+            "${PATCHELF}" --set-soname "audio.primary_amazon.mt8168.so" "${2}"
+            ;;
+        vendor/lib/hw/fireos.hardware.audio@4.0-impl.so|vendor/lib/libaudioprimarydevicehalifclient.so)
+            "${PATCHELF}" --replace-needed "android.hardware.audio.common@4.0-util.so" "android.hardware.audio.common@4.0-util-v28.so" "${2}"
+            ;;
         vendor/lib/lib_uree_mtk_modular_drm.so)
             "${PATCHELF}" --add-needed "libion_mtk_compat.so" "${2}"
             sed -i "s/\x00ion_custom_ioctl\x00/\x00ion_compat_ioctl\x00/" "${2}"
+            ;;
+        vendor/lib/libbessound_hd_mtk_vendor.so|vendor/lib/libcvsd_mtk.so|vendor/lib/libmsbc_mtk.so|vendor/lib/libmtklimiter_vendor.so|vendor/lib/libmtkshifter_vendor.so)
+            "${PATCHELF}" --add-needed "liblog.so" "${2}"
             ;;
         vendor/lib/libnvram.so)
             "${PATCHELF}" --add-needed "libbase_shim.so" "${2}"
