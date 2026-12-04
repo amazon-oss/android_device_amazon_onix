@@ -60,6 +60,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libui_shim.vendor
 
+# Overlays
+PRODUCT_PACKAGES += \
+    FrameworksResOverlayOnyx
+
 # Power
 PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.power@2.0-service.stub \
