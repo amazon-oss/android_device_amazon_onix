@@ -6,6 +6,9 @@ ro.hardware.audio.primary=amazon_wrapper_v28
 vendor.camera.mdp.cz.enable=0
 vendor.camera.mdp.dre.enable=0
 
+# Media
+vendor.mtk.vdec.waitkeyframeforplay=1
+
 # USB
 ro.vendor.usb.pid.adb=0x0588
 ro.vendor.usb.pid.mtp=0x0581

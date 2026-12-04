@@ -56,6 +56,10 @@ PRODUCT_PACKAGES += \
     android.hardware.keymaster@3.0-service.onyx \
     libkeymaster_messages.vendor
 
+# Media
+PRODUCT_PACKAGES += \
+    libui_shim.vendor
+
 # Rootdir
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/etc/fstab.mt8168:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.mt8168 \

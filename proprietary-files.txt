@@ -309,6 +309,26 @@ vendor/lib/hw/keystore.mt8168.so
 vendor/etc/fstab.mount_keys.ro
 vendor/etc/fstab.mount_keys.rw
 
+# Media
+vendor/bin/vpud
+vendor/etc/init/vpud.rc
+vendor/etc/media_codecs_mediatek_video.xml
+vendor/etc/media_codecs_performance.xml
+vendor/etc/mtk_omx_core.cfg
+vendor/lib/libMtkOmxCore.so
+vendor/lib/libMtkOmxVdecEx.so
+vendor/lib/libMtkOmxVenc.so
+vendor/lib/lib_uree_mtk_video_secure_al.so
+vendor/lib/libmp4enc_sa.ca7.so
+vendor/lib/libmtcloader.so
+vendor/lib/libthha.so
+vendor/lib/libtz_uree.so:vendor/lib/libtz_uree-v28.so
+vendor/lib/libvc1dec_sa.ca7.so
+vendor/lib/libvcodec_oal.so
+vendor/lib/libvcodec_utility.so
+vendor/lib/libvcodecdrv.so
+vendor/lib/libvpud_vcodec.so
+
 # NVRAM
 vendor/bin/nvram_daemon
 vendor/etc/init/nvram_daemon.rc
