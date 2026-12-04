@@ -13,6 +13,9 @@ function blob_fixup() {
             "${PATCHELF}" --add-needed "libion_mtk_compat.so" "${2}"
             sed -i "s/\x00ion_custom_ioctl\x00/\x00ion_compat_ioctl\x00/" "${2}"
             ;;
+        vendor/lib/libnvram.so)
+            "${PATCHELF}" --add-needed "libbase_shim.so" "${2}"
+            ;;
     esac
 }
 
