@@ -9,6 +9,10 @@ function blob_fixup() {
         vendor/bin/rpmb_svc)
             sed -i "s|/dev/block/mmcblk0rpmb|/dev/mmcblk0rpmb\x00\x00\x00\x00\x00\x00|" "${2}"
             ;;
+        vendor/lib/lib_uree_mtk_modular_drm.so)
+            "${PATCHELF}" --add-needed "libion_mtk_compat.so" "${2}"
+            sed -i "s/\x00ion_custom_ioctl\x00/\x00ion_compat_ioctl\x00/" "${2}"
+            ;;
     esac
 }
 
