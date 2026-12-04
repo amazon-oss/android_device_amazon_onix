@@ -5,4 +5,6 @@
 -->
 <resources>
     <string name="def_device_name_simple" translatable="false">Fire HD 8 (10th Generation)</string>
+    <fraction name="def_window_animation_scale">75%</fraction>
+    <fraction name="def_window_transition_scale">75%</fraction>
 </resources>
